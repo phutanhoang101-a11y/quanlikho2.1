@@ -1,0 +1,6 @@
+{
+  "name": "Khánh Linh Tech ERP - Hệ thống Quản lý Kho & Bán hàng",
+  "description": "Hệ thống quản lý kho thiết bị công nghệ, đơn hàng, hóa đơn, khách hàng và báo cáo xuất Excel dành cho Công ty Khánh Linh.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
